@@ -1,0 +1,1 @@
+# Stub file to demonstrate the problem

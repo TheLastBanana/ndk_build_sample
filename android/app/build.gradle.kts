@@ -30,6 +30,12 @@ android {
         versionName = flutter.versionName
     }
 
+    externalNativeBuild {
+        ndkBuild {
+            path = file("src/main/cpp/Android.mk")
+        }
+    }
+
     buildTypes {
         release {
             // TODO: Add your own signing config for the release build.
